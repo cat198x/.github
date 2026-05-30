@@ -12,7 +12,7 @@ body:
     id: version
     attributes:
       label: Version / commit
-      description: Output of `catalog198x --version`, or the git commit you built.
+      description: Output of `cat198x --version`, or the git commit you built.
     validations:
       required: false
   - type: dropdown
@@ -31,7 +31,7 @@ body:
     id: command
     attributes:
       label: Command
-      placeholder: catalog198x scan ./roms --dat no-intro.dat
+      placeholder: cat198x scan ./roms --dat no-intro.dat
     validations:
       required: true
   - type: textarea
@@ -45,6 +45,6 @@ body:
     id: actual
     attributes:
       label: Actual result
-      description: What Catalog198x did — the output, the move/dedup it made, or the error.
+      description: What Cat198x did — the output, the move/dedup it made, or the error.
     validations:
       required: true

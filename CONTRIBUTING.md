@@ -1,12 +1,12 @@
-# Contributing to Catalog198x
+# Contributing to Cat198x
 
-Thanks for taking a look. Catalog198x catalogues and verifies retro software
+Thanks for taking a look. Cat198x catalogues and verifies retro software
 collections; it's early days, and help is welcome — especially from people who
 have wrangled large preservation sets and know where the edge cases hide.
 
-This file applies to every repo in the [catalog198x](https://github.com/catalog198x)
-org. The main one is [`catalog198x`](https://github.com/catalog198x/catalog198x)
-(the Rust tool); [`docs`](https://github.com/catalog198x/docs) holds the references.
+This file applies to every repo in the [cat198x](https://github.com/cat198x)
+org. The main one is [`cat198x`](https://github.com/cat198x/cat198x)
+(the Rust tool); [`docs`](https://github.com/cat198x/docs) holds the references.
 
 ## Build and check
 
@@ -22,7 +22,7 @@ return errors instead.
 
 ## The safety bar
 
-Catalog198x reorganises and deduplicates real collections, so the highest bar is
+Cat198x reorganises and deduplicates real collections, so the highest bar is
 **never losing or misidentifying a file**:
 
 - Verification must match the DATs exactly — a hash check that passes the wrong

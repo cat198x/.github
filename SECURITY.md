@@ -1,6 +1,6 @@
 # Security policy
 
-Catalog198x is a file-cataloguing tool, so the realistic risks are crashes,
+Cat198x is a file-cataloguing tool, so the realistic risks are crashes,
 hangs, or — worst of all — data loss when it's pointed at hostile or malformed
 input (corrupt archives, crafted DATs, pathological directory trees), rather than
 remote compromise. Reports are still welcome.

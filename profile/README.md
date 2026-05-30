@@ -1,4 +1,4 @@
-# Catalog198x
+# Cat198x
 
 Cataloguing and verification for retro software collections — ROMs, disk images, and the test suites and OS media that emulators depend on. One tool to inventory a collection, check it against the reference DATs, find the duplicates, and reorganise it into a clean, known-good library.
 
@@ -10,9 +10,9 @@ It's early days, and built in the open.
 
 ## Repositories
 
-- **[catalog198x](https://github.com/catalog198x/catalog198x)** — the cataloguing tool: DAT verification, deduplication, and reorganisation of asset collections.
-- **[docs](https://github.com/catalog198x/docs)** — documentation: the verification model, DAT handling, and library-layout conventions.
+- **[cat198x](https://github.com/cat198x/cat198x)** — the cataloguing tool: DAT verification, deduplication, and reorganisation of asset collections.
+- **[docs](https://github.com/cat198x/docs)** — documentation: the verification model, DAT handling, and library-layout conventions.
 
 ## Part of the 198x family
 
-A sibling project to retro-computing curriculum, emulator, and assembler work that share a hardware-reference layer. Catalog198x keeps the binary side — the ROMs and disk images those projects run — honest and organised.
+A sibling project to retro-computing curriculum, emulator, and assembler work that share a hardware-reference layer. Cat198x keeps the binary side — the ROMs and disk images those projects run — honest and organised.
