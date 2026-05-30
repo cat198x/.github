@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a DAT format, hash, archive type, or cataloguing capability.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's missing
+      description: What can't you do today? If it's a format gap, which DAT or archive type?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Verification / DAT formats
+        - Deduplication
+        - Reorganisation / library layout
+        - Archive / compression support
+        - CLI / reporting
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: What should happen instead? Examples help.
+    validations:
+      required: false

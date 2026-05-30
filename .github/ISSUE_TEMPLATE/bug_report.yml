@@ -1,0 +1,50 @@
+name: Bug report
+description: Wrong verification, data loss, a crash, or other incorrect behaviour.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For a cataloguing tool, the most useful bugs are
+        "it verified, matched, or moved the wrong thing" — so please include the
+        DAT, the files involved, and what you expected versus what happened.
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      description: Output of `catalog198x --version`, or the git commit you built.
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Verification / DAT matching
+        - Deduplication
+        - Reorganisation / moving files
+        - Archive handling
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: catalog198x scan ./roms --dat no-intro.dat
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What you expected, and what says so (the DAT, a known-good catalogue).
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What Catalog198x did — the output, the move/dedup it made, or the error.
+    validations:
+      required: true
