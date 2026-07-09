@@ -1,10 +1,6 @@
 # Cat198x — org container
 
-This folder is the local mirror of the **`cat198x` GitHub org**. It is a
-*container*, not a git repo: each subfolder is its own independent repo with its
-own history and remote (the same pattern as `Code198x/` and `Asm198x/`). The
-umbrella `198x/` repo gitignores this folder; commit inside the specific
-subfolder, never here.
+This folder is the org container for the **`cat198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
 Cat198x is the fifth sibling of the 198x family — the binary-asset cataloguing
 tool (inventory, DAT verification, deduplication, reorganisation) — peer to
