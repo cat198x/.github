@@ -1,18 +1,14 @@
 # Cat198x
 
-Cataloguing and verification for retro software collections — ROMs, disk images, and the test suites and OS media that emulators depend on. One tool to inventory a collection, check it against the reference DATs, find the duplicates, and reorganise it into a clean, known-good library.
+Cataloguing, verification, deduplication, and reorganisation for retro software and media asset collections: ROMs, disk images, test suites, operating-system media, and related binary sets that 198x projects depend on.
 
-Built for the era's preservation sets (TOSEC, and friends): point it at a pile of files and find out what you actually have — what's verified, what's a duplicate, and what's missing.
-
-A rescue and rebrand of Romshelf, brought into the 198x family.
-
-It's early days, and built in the open.
+Cat198x inventories collections, checks files against reference DATs, identifies duplicates and gaps, and prepares known-good library layouts.
 
 ## Repositories
 
-- **[cat198x](https://github.com/cat198x/cat198x)** — the cataloguing tool: DAT verification, deduplication, and reorganisation of asset collections.
-- **[docs](https://github.com/cat198x/docs)** — documentation: the verification model, DAT handling, and library-layout conventions.
+- **[cat198x](https://github.com/cat198x/cat198x)** — active cataloguing tool: DAT verification, deduplication, reorganisation, reviewable apply/reclaim flows, and agent/MCP surfaces.
+- **[docs](https://github.com/cat198x/docs)** — documentation for the verification model, DAT handling, library-layout conventions, safety model, and automation surfaces.
 
 ## Part of the 198x family
 
-A sibling project to retro-computing curriculum, emulator, and assembler work that share a hardware-reference layer. Cat198x keeps the binary side — the ROMs and disk images those projects run — honest and organised.
+Cat198x owns the binary-asset catalogue layer for the 198x family. It complements the curriculum, emulator, assembler, and build-tools projects by keeping the software and media collections they use verified, traceable, and organised.
