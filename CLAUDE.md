@@ -16,7 +16,7 @@ the umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision 
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| `cat198x/` | `cat198x/cat198x` | **Flagship** (Rust). The cataloguing tool. Romshelf migrated in and rebranded 2026-06-01 — ~15.5k LoC, builds clean. |
+| `cat198x/` | `cat198x/cat198x` | **Flagship** Rust cataloguing tool. |
 | [`.github/`](.github/) | `cat198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `cat198x/docs` | Documentation — verification model, DAT handling, library-layout conventions. |
 
@@ -24,9 +24,7 @@ the umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision 
 
 - **Commit in the right subfolder.** Each repo is independent; `git status` from
   the container shows nothing (it isn't a repo).
-- **The flagship is a rescue, not a rewrite** — see the decision record. It
-  landed as rebrand-and-evolve (~15.5k LoC Rust): Romshelf renamed, deps
-  refreshed, 198x skeleton + CI adopted. Don't green-field a new cataloguer.
+- **The flagship exists.** Evolve `cat198x/`; do not green-field a second cataloguer. Historical rescue/rebrand context lives in the decision record.
 - **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
   Cat198x-only decisions live in `cat198x/decisions/`.
 - **It manages the binary side** — the umbrella [`../assets/`](../assets/)
