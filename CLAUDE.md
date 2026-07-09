@@ -2,11 +2,10 @@
 
 This folder is the org container for the **`cat198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
-Cat198x is the fifth sibling of the 198x family — the binary-asset cataloguing
-tool (inventory, DAT verification, deduplication, reorganisation) — peer to
-Code198x, Emu198x, Asm198x, and Forge198x. A rescue and rebrand of Romshelf. See
-the umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the binding decision at
-[`../decisions/cat198x-asset-tooling.md`](../decisions/cat198x-asset-tooling.md).
+Cat198x is the binary-asset cataloguing sibling in the 198x family: inventory,
+DAT verification, deduplication, and safe reorganisation for software/media asset
+collections. See the umbrella context at [`../CLAUDE.md`](../CLAUDE.md) and the
+binding decision at [`../decisions/cat198x-asset-tooling.md`](../decisions/cat198x-asset-tooling.md).
 
 ## Repos in this org
 
