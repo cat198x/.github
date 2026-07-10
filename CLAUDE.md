@@ -14,6 +14,7 @@ binding decision at [`../decisions/cat198x-asset-tooling.md`](../decisions/cat19
 | `cat198x/` | `cat198x/cat198x` | **Flagship** Rust cataloguing tool. |
 | [`.github/`](.github/) | `cat198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `cat198x/docs` | Documentation — verification model, DAT handling, library-layout conventions. |
+| [`cat198x.github.io/`](cat198x.github.io/) | `cat198x/cat198x.github.io` | Public site (Astro, GitHub Pages via Actions). House style mirrors the family sites. |
 
 ## Working here
 
