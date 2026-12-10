@@ -6,8 +6,8 @@ This folder is the org container for the **`cat198x` GitHub organisation**. It i
 
 Cat198x is the binary-asset cataloguing sibling in the 198x family: inventory,
 DAT verification, deduplication, and safe reorganisation for software/media asset
-collections. See the umbrella context at [`../AGENTS.md`](../AGENTS.md) and the
-binding decision at [`../decisions/cat198x-asset-tooling.md`](../decisions/cat198x-asset-tooling.md).
+collections. See the umbrella's project context (private; not part of this repository) and the
+binding decision, the umbrella's decision *Cat198x is an active fifth sibling — the asset-cataloguing tool, rescued from Romshelf* (private; not part of this repository).
 
 ## Repos in this org
 
