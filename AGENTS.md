@@ -6,8 +6,8 @@ This folder is the org container for the **`cat198x` GitHub organisation**. It i
 
 Cat198x is the binary-asset cataloguing sibling in the 198x family: inventory,
 DAT verification, deduplication, and safe reorganisation for software/media asset
-collections. See the umbrella's project context (private; not part of this repository) and the
-binding decision, the umbrella's decision *Cat198x is an active fifth sibling — the asset-cataloguing tool, rescued from Romshelf* (private; not part of this repository).
+collections. See the 198x family's shared project context (private; not part of this repository) and the
+binding decision, the 198x family's decision *Cat198x is an active fifth sibling — the asset-cataloguing tool, rescued from Romshelf* (private; not part of this repository).
 
 ## Repos in this org
 
@@ -23,7 +23,7 @@ binding decision, the umbrella's decision *Cat198x is an active fifth sibling �
 - **Commit in the right subfolder.** Each repo is independent; `git status` from
   the container shows nothing (it isn't a repo).
 - **The flagship exists.** Evolve `cat198x/`; do not green-field a second cataloguer. Historical rescue/rebrand context lives in the decision record.
-- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
+- **Cross-project decisions** live in the 198x family's decisions (private; not part of this repository);
   Cat198x-only decisions live in `cat198x/decisions/`.
-- **It manages the binary side** — the umbrella's asset library
+- **It manages the binary side** — the 198x family's asset library
   (private); the prose reference layer (the project's private reference library, which is never cited by path; cite the published source by name (title, publisher or author, year, page or section)) is a separate concern.
