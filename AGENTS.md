@@ -23,7 +23,7 @@ binding decision at [`../decisions/cat198x-asset-tooling.md`](../decisions/cat19
 - **Commit in the right subfolder.** Each repo is independent; `git status` from
   the container shows nothing (it isn't a repo).
 - **The flagship exists.** Evolve `cat198x/`; do not green-field a second cataloguer. Historical rescue/rebrand context lives in the decision record.
-- **Cross-project decisions** live in the umbrella [`../decisions/`](../decisions/);
+- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
   Cat198x-only decisions live in `cat198x/decisions/`.
-- **It manages the binary side** — the umbrella [`../assets/`](../assets/)
-  library; `../reference/` (prose) is a separate concern.
+- **It manages the binary side** — the umbrella's asset library
+  (private); the prose reference layer (the project's private reference library, which is never cited by path; cite the published source by name (title, publisher or author, year, page or section)) is a separate concern.
