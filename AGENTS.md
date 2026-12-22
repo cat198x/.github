@@ -22,6 +22,7 @@ binding decision, the 198x family's decision *Cat198x is an active fifth sibling
 
 - **Commit in the right subfolder.** Each repo is independent; `git status` from
   the container shows nothing (it isn't a repo).
+- **Parked since 9 December 2026.** No new feature work is planned, and new family work must not depend on Cat198x until an evaluation settles whether it stays in the family. It is still the tool for the asset library.
 - **The flagship exists.** Evolve `cat198x/`; do not green-field a second cataloguer. Historical rescue/rebrand context lives in the decision record.
 - **Cross-project decisions** live in the 198x family's decisions (private; not part of this repository);
   Cat198x-only decisions live in `cat198x/decisions/`.
